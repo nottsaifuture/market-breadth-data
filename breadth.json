@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:55:30Z",
+ "generated": "2026-12-12T10:36:12Z",
  "universe": 493,
  "rules": {
   "nearHigh": 3.0,
@@ -8,40 +8,23 @@
   "window": 120
  },
  "latest": {
-  "date": "2026-12-10",
-  "pct50": 42.6,
-  "pct200": 53.4,
-  "narrow50": 20.0,
-  "gap": -22.6,
-  "above50": 209,
+  "date": "2026-12-11",
+  "pct50": 41.3,
+  "pct200": 50.9,
+  "narrow50": 26.7,
+  "gap": -14.6,
+  "above50": 203,
   "counted50": 491,
   "counted200": 491,
   "narrowCounted": 30,
-  "ndxDist": -16.8,
-  "spxDist": -9.9,
+  "ndxDist": -15.7,
+  "spxDist": -9.6,
   "lit": 0,
   "state": "WATCH",
-  "day": 56,
+  "day": 57,
   "watchFrom": "2026-09-23"
  },
  "history": [
-  {
-   "date": "2025-10-02",
-   "pct50": 59.3,
-   "pct200": 69.0,
-   "narrow50": 53.3,
-   "gap": -6.0,
-   "above50": 291,
-   "counted50": 491,
-   "counted200": 490,
-   "narrowCounted": 30,
-   "ndxDist": 0.0,
-   "spxDist": 0.0,
-   "lit": 0,
-   "state": "CLEAR",
-   "day": null,
-   "watchFrom": null
-  },
   {
    "date": "2025-10-03",
    "pct50": 62.9,
@@ -5123,6 +5106,23 @@
    "lit": 0,
    "state": "WATCH",
    "day": 56,
+   "watchFrom": "2026-09-23"
+  },
+  {
+   "date": "2026-12-11",
+   "pct50": 41.3,
+   "pct200": 50.9,
+   "narrow50": 26.7,
+   "gap": -14.6,
+   "above50": 203,
+   "counted50": 491,
+   "counted200": 491,
+   "narrowCounted": 30,
+   "ndxDist": -15.7,
+   "spxDist": -9.6,
+   "lit": 0,
+   "state": "WATCH",
+   "day": 57,
    "watchFrom": "2026-09-23"
   }
  ]
